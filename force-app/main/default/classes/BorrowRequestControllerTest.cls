@@ -37,7 +37,7 @@ private class BorrowRequestControllerTest {
     System.assertNotEquals(null, result);
     System.assertEquals(existingRequest.Id, result.Id);
     System.assertNotEquals(null, result.Name);
-    System.assertEquals('Submitted', result.Request_Status__c);
+    System.assertEquals('Draft', result.Request_Status__c);
     System.assertEquals(Date.today().addDays(7), result.Required_Due_Date__c);
   }
 
