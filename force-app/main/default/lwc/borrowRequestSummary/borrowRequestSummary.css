@@ -1,64 +1,63 @@
-
 .detail-row {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 14px;
-    flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
 }
 
 .status-badge {
-    display: inline-block;
-    padding: 5px 12px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: 700;
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
 }
 
 /* Approved */
 .status-approved {
-    background-color: #e5f5e5;
-    color: #2e844a;
+  background-color: #e5f5e5;
+  color: #2e844a;
 }
 
 /* Rejected */
 .status-rejected {
-    background-color: #fde7e7;
-    color: #ba0517;
+  background-color: #fde7e7;
+  color: #ba0517;
 }
 
 /* Submitted and Pending */
 .status-pending {
-    background-color: #fff1d6;
-    color: #8c4b02;
+  background-color: #fff1d6;
+  color: #8c4b02;
 }
 
 /* Issued */
 .status-issued {
-    background-color: #e5f3ff;
-    color: #0176d3;
+  background-color: #e5f3ff;
+  color: #0176d3;
 }
 
 /* Returned */
 .status-returned {
-    background-color: #e5f5e5;
-    color: #2e844a;
+  background-color: #e5f5e5;
+  color: #2e844a;
 }
 
 /* Overdue */
 .status-overdue {
-    background-color: #fde7e7;
-    color: #ba0517;
+  background-color: #fde7e7;
+  color: #ba0517;
 }
 
 /* Cancelled */
 .status-cancelled {
-    background-color: #eeeeee;
-    color: #444444;
+  background-color: #eeeeee;
+  color: #444444;
 }
 
 /* Other statuses */
 .status-default {
-    background-color: #eeeeee;
-    color: #444444;
+  background-color: #eeeeee;
+  color: #444444;
 }

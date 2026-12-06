@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Issued_Quantity_Cannot_Exceed_Requested</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(
+    Requested_Quantity__c &lt;= 0,
+    Issued_Quantity__c &lt; 0,
+    Issued_Quantity__c &gt; Requested_Quantity__c,
+    Returned_Quantity__c &lt; 0,
+    Returned_Quantity__c &gt; Issued_Quantity__c
+)</errorConditionFormula>
+    <errorMessage
+  >Requested quantity must be positive. Issued and returned quantities cannot exceed their allowed limits.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Submitted_Request_Requires_Details</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Request_Status__c, &quot;Submitted&quot;),
+    OR(
+        ISBLANK(Request_Date__c),
+        ISBLANK(Required_Due_Date__c),
+        ISBLANK(Borrower__c),
+        ISBLANK(Lending_Policy__c)
+    )
+)</errorConditionFormula>
+    <errorMessage
+  >Please enter Request Date, Required Due Date, Borrower, and Lending Policy before submitting.</errorMessage>
+</ValidationRule>

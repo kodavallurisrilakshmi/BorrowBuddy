@@ -1,54 +1,47 @@
-
 <template>
-    <lightning-card
-        title="Borrow Request Summary"
-        icon-name="standard:approval">
+  <lightning-card title="Borrow Request Summary" icon-name="standard:approval">
+    <div class="slds-p-around_medium">
+      <!-- Loading Spinner -->
+      <template lwc:if={isLoading}>
+        <lightning-spinner
+          alternative-text="Loading Borrow Request"
+          size="small"
+        >
+        </lightning-spinner>
+      </template>
 
-        <div class="slds-p-around_medium">
-
-            <!-- Loading Spinner -->
-            <template lwc:if={isLoading}>
-                <lightning-spinner
-                    alternative-text="Loading Borrow Request"
-                    size="small">
-                </lightning-spinner>
-            </template>
-
-            <!-- Borrow Request Details -->
-            <template lwc:if={request}>
-                <div class="detail-row">
-                    <strong>Request Number:</strong>
-                    <span>{request.Name}</span>
-                </div>
-
-                <div class="detail-row">
-                    <strong>Request Status:</strong>
-
-                    <span class={requestStatusClass}>
-                        {request.Request_Status__c}
-                    </span>
-                </div>
-
-                <div class="detail-row">
-                    <strong>Required Due Date:</strong>
-
-                    <lightning-formatted-date-time
-                        value={request.Required_Due_Date__c}
-                        year="numeric"
-                        month="short"
-                        day="2-digit">
-                    </lightning-formatted-date-time>
-                </div>
-            </template>
-
-            <!-- Error Message -->
-            <template lwc:if={error}>
-                <div class="slds-text-color_error slds-m-top_small">
-                    Unable to load Borrow Request details.
-                    Please refresh the page.
-                </div>
-            </template>
-
+      <!-- Borrow Request Details -->
+      <template lwc:if={request}>
+        <div class="detail-row">
+          <strong>Request Number:</strong>
+          <span>{request.Name}</span>
         </div>
-    </lightning-card>
+
+        <div class="detail-row">
+          <strong>Request Status:</strong>
+
+          <span class={requestStatusClass}> {request.Request_Status__c} </span>
+        </div>
+
+        <div class="detail-row">
+          <strong>Required Due Date:</strong>
+
+          <lightning-formatted-date-time
+            value={request.Required_Due_Date__c}
+            year="numeric"
+            month="short"
+            day="2-digit"
+          >
+          </lightning-formatted-date-time>
+        </div>
+      </template>
+
+      <!-- Error Message -->
+      <template lwc:if={error}>
+        <div class="slds-text-color_error slds-m-top_small">
+          Unable to load Borrow Request details. Please refresh the page.
+        </div>
+      </template>
+    </div>
+  </lightning-card>
 </template>

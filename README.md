@@ -1,4 +1,5 @@
 # BorrowBuddy
+
 ## Smart Equipment Lending & Return Management System
 
 ![Salesforce](https://img.shields.io/badge/Platform-Salesforce-blue)
@@ -38,19 +39,19 @@ The main objectives of BorrowBuddy are:
 
 ## 4. Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Salesforce CRM | Application platform |
-| Salesforce Lightning Experience | User interface |
-| Apex | Server-side business logic |
-| SOQL | Salesforce data retrieval |
-| Lightning Web Components | Custom user interface components |
-| Salesforce Approval Process | Request approval automation |
-| Salesforce Reports | Data analysis and reporting |
-| Salesforce Dashboards | Visual representation of reports |
-| Salesforce CLI | Metadata deployment and development |
-| Visual Studio Code | Development environment |
-| Jest | Lightning Web Component testing |
+| Technology                      | Purpose                             |
+| ------------------------------- | ----------------------------------- |
+| Salesforce CRM                  | Application platform                |
+| Salesforce Lightning Experience | User interface                      |
+| Apex                            | Server-side business logic          |
+| SOQL                            | Salesforce data retrieval           |
+| Lightning Web Components        | Custom user interface components    |
+| Salesforce Approval Process     | Request approval automation         |
+| Salesforce Reports              | Data analysis and reporting         |
+| Salesforce Dashboards           | Visual representation of reports    |
+| Salesforce CLI                  | Metadata deployment and development |
+| Visual Studio Code              | Development environment             |
+| Jest                            | Lightning Web Component testing     |
 
 ## 5. Main Features
 
@@ -112,33 +113,33 @@ The custom object stores borrowing request information.
 
 ### Important Fields
 
-| Field | Description |
-|---|---|
-| Request Number | Unique identifier for a borrowing request |
-| Request Status | Current status of the request |
-| Approval Status | Approval-related information |
-| Request Date | Date the request was created |
-| Required Due Date | Expected due date |
-| Purpose | Reason for borrowing equipment |
-| Borrower | Lookup relationship to Contact |
-| Department | Lookup relationship to Account |
-| Lending Policy | Relationship to the Lending Policy object |
-| Policy Limit Exceeded | Indicates whether the configured policy limit is exceeded |
-| Days Overdue | Tracks overdue duration through the configured field logic |
+| Field                 | Description                                                |
+| --------------------- | ---------------------------------------------------------- |
+| Request Number        | Unique identifier for a borrowing request                  |
+| Request Status        | Current status of the request                              |
+| Approval Status       | Approval-related information                               |
+| Request Date          | Date the request was created                               |
+| Required Due Date     | Expected due date                                          |
+| Purpose               | Reason for borrowing equipment                             |
+| Borrower              | Lookup relationship to Contact                             |
+| Department            | Lookup relationship to Account                             |
+| Lending Policy        | Relationship to the Lending Policy object                  |
+| Policy Limit Exceeded | Indicates whether the configured policy limit is exceeded  |
+| Days Overdue          | Tracks overdue duration through the configured field logic |
 
 The data model uses Salesforce relationships to connect borrowing requests with relevant borrower, department, and lending policy records.
 
 ## 7. Salesforce Components
 
-| Component | Name |
-|---|---|
-| Custom Object | `Borrow_Request__c` |
-| Apex Controller | `BorrowRequestController` |
-| Apex Test Class | `BorrowRequestControllerTest` |
-| Lightning Web Component | `borrowRequestSummary` |
-| Approval Process | Borrow Request Manager Approval |
-| Permission Set | BorrowBuddy Lending User |
-| Dashboard | BorrowBuddy – Executive Dashboard |
+| Component               | Name                              |
+| ----------------------- | --------------------------------- |
+| Custom Object           | `Borrow_Request__c`               |
+| Apex Controller         | `BorrowRequestController`         |
+| Apex Test Class         | `BorrowRequestControllerTest`     |
+| Lightning Web Component | `borrowRequestSummary`            |
+| Approval Process        | Borrow Request Manager Approval   |
+| Permission Set          | BorrowBuddy Lending User          |
+| Dashboard               | BorrowBuddy – Executive Dashboard |
 
 ## 8. Apex Development
 
@@ -384,17 +385,17 @@ sf force lightning lwc test run
 
 ## 17. Common Salesforce CLI Commands
 
-| Command | Purpose |
-|---|---|
-| `sf org login web` | Authorize a Salesforce org |
-| `sf org open` | Open the authorized org |
-| `sf org list` | View connected Salesforce orgs |
-| `sf project deploy start` | Deploy metadata to an org |
-| `sf project retrieve start` | Retrieve metadata from an org |
-| `sf apex run test` | Execute Apex tests |
-| `sf data` | Work with Salesforce data |
-| `sf alias` | Manage org aliases |
-| `sf config` | Configure Salesforce CLI settings |
+| Command                     | Purpose                           |
+| --------------------------- | --------------------------------- |
+| `sf org login web`          | Authorize a Salesforce org        |
+| `sf org open`               | Open the authorized org           |
+| `sf org list`               | View connected Salesforce orgs    |
+| `sf project deploy start`   | Deploy metadata to an org         |
+| `sf project retrieve start` | Retrieve metadata from an org     |
+| `sf apex run test`          | Execute Apex tests                |
+| `sf data`                   | Work with Salesforce data         |
+| `sf alias`                  | Manage org aliases                |
+| `sf config`                 | Configure Salesforce CLI settings |
 
 ## 18. Project Outcomes
 

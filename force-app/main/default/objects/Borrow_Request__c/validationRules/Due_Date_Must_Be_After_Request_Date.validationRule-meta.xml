@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Due_Date_Must_Be_After_Request_Date</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Request_Date__c)),
+    NOT(ISBLANK(Required_Due_Date__c)),
+    Required_Due_Date__c &lt; Request_Date__c
+)</errorConditionFormula>
+    <errorMessage
+  >Required Due Date must be on or after Request Date.</errorMessage>
+</ValidationRule>
